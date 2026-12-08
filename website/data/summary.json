@@ -1,0 +1,29 @@
+{
+  "cases": 37835,
+  "receipts": 113505,
+  "unsafe_cases": {
+    "clear-before": 0,
+    "clear-after": 18540,
+    "version-ack": 0
+  },
+  "paired_copies": {
+    "lower": 13891,
+    "equal": 23944,
+    "higher": 0,
+    "excluded": 0
+  },
+  "examples": {
+    "lost_update": 3,
+    "saved_copy": 4,
+    "lost_update_and_saved_copy": 898
+  },
+  "cohort_sha256": "00d60ad6ce246e1c2626f929e9fd26817da6c8c6292b32ac5932076821852ebd",
+  "results_sha256": "1f4aa3285c98753f4272a4db447c361246fc448d85c758e941e62bdb449d1172",
+  "metric_schema": [
+    "mismatched_pages",
+    "drain_pages",
+    "redundant_drain_pages",
+    "total_page_copies",
+    "final_snapshot"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "cohort_sha256": "00d60ad6ce246e1c2626f929e9fd26817da6c8c6292b32ac5932076821852ebd",
+  "cases": 37835,
+  "outcomes_examined": false,
+  "protocol_sha256": "3d74f25abf76a985bf0d8d4e86187f9df6d90adbef43f66773e86cf45f382b01",
+  "seed": "none; exhaustive declared finite domain",
+  "stopping_rule": "evaluate all sealed cases once, retain first failures",
+  "methods": [
+    "clear-before",
+    "clear-after",
+    "version-ack"
+  ]
+}
