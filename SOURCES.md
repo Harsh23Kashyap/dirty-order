@@ -1,0 +1,11 @@
+# Source and execution ledger
+
+- Official faculty profile: https://www.cics.umass.edu/about/directory/peter-klemperer. Current directory identifies Senior Teaching Faculty; MS supervision, openings and funding were not established.
+- Author research page: https://peterklemperer.com/blog/research/. The old about page and CMU biographies are dated and are not current-affiliation evidence.
+- Selected source: https://www.pdl.cmu.edu/PDL-FTP/associated/pklemperer_ece_2014.pdf. *Efficient Hypervisor Based Malware Detection*, Peter Friedrich Klemperer, title May 2015 / copyright 2014. Acquired 2026-12-08; 1,364,189 bytes, SHA-256 a215a85de5dd624630565e99744d2d26efa22cee54e577422c0be5b59a3bf590. Entire text to bibliography entry 79 and all 141 physical rendered pages inspected. No separate appendix follows. Figure 6.18’s 128-second/<64 MB cell is an expectation, not an observed trial. The source’s 2048 GB/2048 MB discrepancy is unresolved.
+- Distinct journal article: *High-Performance Memory Snapshotting for Real-Time, Consistent, Hypervisor-Based Monitors*, IEEE TDSC 17(3), 518–535, May–June 2020; DOI 10.1109/TDSC.2018.2805904. Metadata/abstract only; full paper not acquired or read. An unresolved mirror was not substituted as the same version.
+- Pinned implementation context: https://github.com/libvmi/libvmi/tree/52d4b07cb3b0a27cfe7a1c5127369ebc4d79861b. Read README.rst, COPYING, COPYING.LESSER, libvmi/driver/kvm/README.md, tools/qemu-kvm-patch/README and tools/qemu-kvm-patch/kvm-physmem-access-physmem-snapshot_1.6.0.patch in full. No upstream execution. The snapshot patch has no delta/pre-copy dirty-list mechanism and no explicit pause/resume in qmp_snapshot_create itself. It cannot alone establish caller/hypervisor coherence. The modern KVMi driver is distinct from this historical patch.
+
+## Executed materials
+
+Only original standard-library Python state-model code and original browser JavaScript were executed. There was no VM, kernel patch, malware, model, real memory capture or hardware benchmark. Original source environment: 3.14.7 / macOS-26.6-arm64-arm-64bit-Mach-O. Python environment is recorded separately; no third-party runtime packages are required. CUA used the actual Chrome UI for scoped interactions. Node checked website calculation code independently of Chrome UI testing.
